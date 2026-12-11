@@ -16,6 +16,7 @@ class SettingsPage extends StatefulWidget {
 class _SettingsPageState extends State<SettingsPage> {
     static Uri sourceCodeURI = Uri.parse("https://github.com/Strascrous/App");
     static Uri donationURI = Uri.parse("https://ko-fi.com/orion_offi");
+    static Uri discordURI = Uri.parse("https://discord.strascrous.fr");
     final box = GetStorage();
 
     IconData _getThemeIcon(ThemeMode theme) {
@@ -82,6 +83,12 @@ class _SettingsPageState extends State<SettingsPage> {
                         title: const Text('Code source'),
                         subtitle: const Text("Le code source de l'application"),
                         onTap: () => openUri(sourceCodeURI),
+                    ),
+                    ListTile(
+                        leading: Icon(Icons.chat),
+                        title: const Text('Discord'),
+                        subtitle: const Text("Le serveur Discord dédié à l'application"),
+                        onTap: () => openUri(discordURI),
                     ),
                     ListTile(
                         leading: Icon(Icons.info_outline),
